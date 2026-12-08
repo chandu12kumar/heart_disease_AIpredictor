@@ -1,6 +1,6 @@
-# CardioGuard Frontend — Client-Side Application
+# Cardioshield Frontend — Client-Side Application
 
-Modern, accessible, and responsive user interface for the **CardioGuard Heart Health Risk Assessment & Recovery Platform**.
+Modern, accessible, and responsive user interface for the **Cardioshield Heart Health Risk Assessment & Recovery Platform**.
 
 Built with **React 19**, **Vite**, and **Tailwind CSS v4**.
 
@@ -8,7 +8,7 @@ Built with **React 19**, **Vite**, and **Tailwind CSS v4**.
 
 ## 📖 About the Project
 
-**CardioGuard** provides an intuitive, empathetic, and confidential web experience for individuals seeking to understand their cardiovascular risk:
+**Cardioshield** provides an intuitive, empathetic, and confidential web experience for individuals seeking to understand their cardiovascular risk:
 - **Fast 2-Minute Screening:** Guided 11-question clinical vitals form with input validation and instant sample presets.
 - **Visual Risk Meter & Report:** Live probability score gauge, doctor-ready discussion summary, and one-click printable report export.
 - **Dedicated Heart Disease Recovery Guide:** A 4-stage lifestyle and medical guide on medication adherence, heart-healthy eating, safe cardio walking, and stress relief.
@@ -22,37 +22,37 @@ Built with **React 19**, **Vite**, and **Tailwind CSS v4**.
 
 ```
 frontend/
-├── public/                     # Static assets (favicons, icons)
+├── public/                     
 ├── src/
-│   ├── assets/                 # Graphics & images
-│   │   └── heart-glow.png      # 3D holographic standing heart
-│   ├── components/             # Reusable UI components
-│   │   ├── AnimatedBackground  # Ambient animated color orbs
-│   │   ├── ECGLine             # Animated SVG pulse line
-│   │   ├── EmergencyAlert      # Critical symptom alert banner
-│   │   ├── Footer              # Global footer & legal disclaimer
-│   │   ├── LoadingSpinner      # Accessible pulsing cardiac loader
-│   │   ├── Navbar              # Brand header & navigation controls
-│   │   ├── PageTransition      # Smooth view transition wrapper
-│   │   ├── PredictionForm      # 11-feature validated clinical form
-│   │   ├── RiskCard            # Visual risk meter & action items
-│   │   └── ThemeToggle         # Light / Dark mode toggle
+│   ├── assets/                 
+│   │   └── heart-glow.png    
+│   ├── components/            
+│   │   ├── AnimatedBackground 
+│   │   ├── ECGLine             
+│   │   ├── EmergencyAlert      
+│   │   ├── Footer              
+│   │   ├── LoadingSpinner      
+│   │   ├── Navbar              
+│   │   ├── PageTransition      
+│   │   ├── PredictionForm      
+│   │   ├── RiskCard            
+│   │   └── ThemeToggle         
 │   ├── context/
-│   │   ├── LanguageContext     # English & Hindi language state
-│   │   └── ThemeContext        # Theme state provider
+│   │   ├── LanguageContext     
+│   │   └── ThemeContext        
 │   ├── locales/
-│   │   └── translations.js     # Human-centered bilingual copy
+│   │   └── translations.js     
 │   ├── pages/
-│   │   ├── About.jsx           # Methodology & architecture
-│   │   ├── Home.jsx            # Hero section with 360° spinning heart
-│   │   ├── Predict.jsx         # Risk assessment flow
-│   │   ├── RecoveryTips.jsx    # 4-stage cardiac recovery guide
-│   │   └── Result.jsx          # Printable result report
+│   │   ├── About.jsx           
+│   │   ├── Home.jsx            
+│   │   ├── Predict.jsx         
+│   │   ├── RecoveryTips.jsx    
+│   │   └── Result.jsx          
 │   ├── services/
-│   │   └── api.js              # REST API client
-│   ├── App.jsx                 # Routing & global providers
-│   ├── index.css               # Tailwind directives & 3D keyframes
-│   └── main.jsx                # Application root
+│   │   └── api.js              
+│   ├── App.jsx                 
+│   ├── index.css               
+│   └── main.jsx                
 ├── package.json
 └── vite.config.js
 ```

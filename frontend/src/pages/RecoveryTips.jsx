@@ -53,7 +53,7 @@ export default function RecoveryTips() {
       {/* Reassuring Clinical Overview Card */}
       <div className="rounded-3xl glass-card p-6 sm:p-8 border border-rose-200/80 dark:border-rose-900/40 relative overflow-hidden shadow-lg cardiac-glow">
         <div className="flex flex-col md:flex-row items-start md:items-center gap-6">
-          <div className="w-14 h-14 rounded-2xl bg-gradient-to-tr from-rose-600 to-red-500 text-white flex items-center justify-center shrink-0 shadow-md shadow-rose-500/25">
+          <div className="w-14 h-14 rounded-2xl bg-linear-to-tr from-rose-600 to-red-500 text-white flex items-center justify-center shrink-0 shadow-md shadow-rose-500/25">
             <Heart className="w-7 h-7 fill-white" />
           </div>
           <div className="space-y-2 flex-1">
@@ -67,36 +67,6 @@ export default function RecoveryTips() {
         </div>
       </div>
 
-      {/* Emergency Warning Signs Banner */}
-      {/* <section className="rounded-3xl bg-gradient-to-r from-red-600 via-rose-600 to-red-700 text-white p-6 sm:p-8 shadow-xl space-y-4">
-        <div className="flex items-center gap-3">
-          <ShieldAlert className="w-6 h-6 shrink-0" />
-          <h2 className="text-lg sm:text-xl font-bold">
-            {r('emergencyHeading')}
-          </h2>
-        </div>
-        <p className="text-xs sm:text-sm text-red-100 leading-relaxed">
-          {r('emergencyDesc')}
-        </p>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
-          <div className="flex items-start gap-2 text-xs sm:text-sm bg-black/15 p-3 rounded-xl backdrop-blur-xs">
-            <span className="w-2 h-2 rounded-full bg-white shrink-0 mt-1.5" />
-            <span>{r('redFlag1')}</span>
-          </div>
-          <div className="flex items-start gap-2 text-xs sm:text-sm bg-black/15 p-3 rounded-xl backdrop-blur-xs">
-            <span className="w-2 h-2 rounded-full bg-white shrink-0 mt-1.5" />
-            <span>{r('redFlag2')}</span>
-          </div>
-          <div className="flex items-start gap-2 text-xs sm:text-sm bg-black/15 p-3 rounded-xl backdrop-blur-xs">
-            <span className="w-2 h-2 rounded-full bg-white shrink-0 mt-1.5" />
-            <span>{r('redFlag3')}</span>
-          </div>
-          <div className="flex items-start gap-2 text-xs sm:text-sm bg-black/15 p-3 rounded-xl backdrop-blur-xs">
-            <span className="w-2 h-2 rounded-full bg-white shrink-0 mt-1.5" />
-            <span>{r('redFlag4')}</span>
-          </div>
-        </div>
-      </section> */}
 
       {/* Step 1: Medical Adherence & Doctor Care */}
       <section className="space-y-6">
@@ -237,7 +207,7 @@ export default function RecoveryTips() {
       </section>
 
       {/* Action CTA & Assessment Link */}
-      <div className="rounded-3xl bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 text-white p-8 sm:p-12 text-center space-y-6 shadow-xl border border-slate-700/80">
+      <div className="rounded-3xl bg-linear-to-r from-slate-900 via-slate-800 to-slate-900 text-white p-8 sm:p-12 text-center space-y-6 shadow-xl border border-slate-700/80">
         <h2 className="text-2xl sm:text-3xl font-bold tracking-tight">
           {language === 'hi'
             ? 'क्या आपने अपने वर्तमान हृदय संकेतकों की जांच की है?'
@@ -251,7 +221,7 @@ export default function RecoveryTips() {
         <div className="pt-2 flex justify-center">
           <Link
             to="/predict"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl bg-gradient-to-r from-rose-600 to-red-600 hover:from-rose-500 hover:to-red-500 text-white font-bold text-sm shadow-lg shadow-rose-600/30 transition-all hover:scale-105"
+            className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl bg-linear-to-r from-rose-600 to-red-600 hover:from-rose-500 hover:to-red-500 text-white font-bold text-sm shadow-lg shadow-rose-600/30 transition-all hover:scale-105"
           >
             <Activity className="w-4 h-4" />
             <span>{t('home.ctaCheckRisk')}</span>

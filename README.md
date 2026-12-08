@@ -1,4 +1,4 @@
-# CardioGuard — Heart Health Risk Assessment & Recovery Platform
+# Heart Disease Prediction System
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg?logo=python&logoColor=white)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Flask-3.1-black.svg?logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
@@ -107,7 +107,7 @@ HeartDisease-project/
 
 ---
 
-## ⚙️ How It Works (System Architecture & Pipeline)
+## ⚙️ How It Works (System Architecture)
 
 The system is split into an interactive client-side web application and a lightweight, high-performance machine learning inference service.
 
@@ -115,25 +115,6 @@ The system is split into an interactive client-side web application and a lightw
   <img src="docs/workflow.png" alt="CardioGuard System Architecture and Workflow" width="850" />
 </p>
 
-### Pipeline Flowchart
-
-```mermaid
-flowchart TD
-    subgraph Frontend ["Frontend (React 19 + Tailwind CSS)"]
-        A[User Enters 11 Health Metrics] --> B[Client Validation: Ranges & Format]
-        B --> C[Post JSON to /api/predict]
-        I[Receive Classification & Probability] --> J[Render Result Dashboard]
-    end
-
-    subgraph Backend ["Backend API (Flask & Python)"]
-        C --> D["utils/validation.py: Sanitization & Boundaries"]
-        D --> E["Feature Mapping & One-Hot Encoding: 11 to 15 Dimensions"]
-        E --> F["StandardScaler: Feature Normalization"]
-        F --> G["K-Nearest Neighbors Classifier (K=5)"]
-        G --> H["Risk Stratification: Class 0/1 & Confidence Score"]
-        H --> I
-    end
-```
 
 ### Step-by-Step Data Flow
 
